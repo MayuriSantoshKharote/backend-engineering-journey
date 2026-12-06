@@ -23,3 +23,4 @@ const result = calculate(10, 5, (x, y) => {
 });
 
 console.log(result);
+
