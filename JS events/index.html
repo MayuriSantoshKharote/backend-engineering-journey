@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Events Practice</title>
+</head>
+<body>
+
+    <h1>JavaScript Events</h1>
+
+    <!-- Events written directly in HTML -->
+
+    <h2>1. Inline Events</h2>
+
+    <!-- onclick event -->
+    <button onclick="console.log('Button is clicked'); alert('File saved successfully')">
+        Click Me
+    </button>
+
+    <!-- ondblclick event -->
+    <button ondblclick="console.log('Button clicked twice'); alert('Second file saved successfully')">
+        Double Click Me
+    </button>
+
+    <!-- onmouseover event -->
+    <div onmouseover="console.log('You are on the div')">
+        Move your mouse over this div
+    </div>
+
+
+    <h2>2. Events written in JavaScript</h2>
+
+    <button id="btn">Click Me using JS</button>
+
+    <div id="box">
+        Move your mouse here to calculate two numbers
+    </div>
+
+    <button id="btn">Click Me</button>
+
+<button id="doubleBtn">Double Click Me</button>
+
+<div id="box">Move your mouse over this div</div>
+
+<div id="additionBox">Move your mouse here to calculate</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
