@@ -113,3 +113,54 @@ POST   - Create a new note
 GET    - Fetch all notes
 DELETE - Delete a note
 */
+
+// ==========================================
+// PATCH METHOD
+// ==========================================
+
+// Updating only the description of a note
+
+app.patch('/notes/:index', (req, res) => {
+    const index = req.params.index;
+
+    const description = req.body.description;
+    notes[index].description = description;
+
+    res.status(200).json({
+        message: "Note updated successfully"
+    });
+});
+
+// Postman Body:
+/*
+{
+    "description": "Updated Description of 1st"
+}
+*/
+
+
+// ==========================================
+// PATCH METHOD - Updating Multiple Fields
+// ==========================================
+
+app.patch('/notes/:index', (req, res) => {
+    const index = req.params.index;
+
+    const description = req.body.description;
+    notes[index].description = description;
+
+    const title = req.body.title;
+    notes[index].title = title;
+
+    res.status(200).json({
+        message: "Note updated successfully"
+    });
+});
+
+// Postman Body:
+/*
+{
+    "description": "Updated Description of 1st",
+    "title": "Updated Title for 1"
+}
+*/
